@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CvDossier | Currículos, documentos profissionais e vagas</title>
+  <meta name="description" content="Cria currículos, cartas e relatórios no telemóvel. Encontra vagas e acompanha candidaturas ou publica vagas e organiza entrevistas. Para iOS e Android.">
+  <meta name="theme-color" content="#0A2A6B">
+  <link rel="canonical" href="https://cvdossier.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CvDossier">
+  <meta property="og:title" content="CvDossier | Currículos, documentos profissionais e vagas">
+  <meta property="og:description" content="Cria currículos, cartas e relatórios no telemóvel. Encontra vagas e acompanha candidaturas ou publica vagas e organiza entrevistas. Para iOS e Android.">
+  <meta property="og:url" content="https://cvdossier.app/">
+  <meta property="og:image" content="https://cvdossier.app/assets/marca/logo-com-nome.png">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="Logótipo do CvDossier">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://cvdossier.app/#website",
+        "name": "CvDossier",
+        "alternateName": "CV Dossier",
+        "url": "https://cvdossier.app/",
+        "inLanguage": "pt",
+        "publisher": { "@id": "https://cvdossier.app/#organization" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://cvdossier.app/#organization",
+        "name": "CvDossier",
+        "alternateName": "CV Dossier",
+        "url": "https://cvdossier.app/",
+        "logo": "https://cvdossier.app/assets/marca/logo-com-nome.png",
+        "email": "geralcvdossier@gmail.com",
+        "sameAs": [
+          "https://www.instagram.com/cvdossier.app",
+          "https://www.tiktok.com/@cvdossier.app",
+          "https://www.linkedin.com/company/cvdossierapp/",
+          "https://youtube.com/@cvdossierapp"
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/png" href="assets/marca/favicon.png">
+  <link rel="apple-touch-icon" href="assets/marca/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=modelos-3">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+  <!-- Moldura comum aos ecrãs da app -->
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="device-status" viewBox="0 0 390 54">
+      <text x="54" y="33" fill="currentColor" font-family="system-ui,sans-serif" font-size="16" font-weight="600" text-anchor="middle">9:24</text>
+      <rect x="141" y="11" width="108" height="31" rx="15.5" fill="#020307"/>
+      <circle cx="232" cy="26.5" r="5" fill="#111827"/>
+      <g fill="currentColor">
+        <rect x="278" y="28" width="3.5" height="5" rx="1"/><rect x="283" y="25" width="3.5" height="8" rx="1"/>
+        <rect x="288" y="22" width="3.5" height="11" rx="1"/><rect x="293" y="19" width="3.5" height="14" rx="1"/>
+        <path d="M301 23q9-8 18 0l-2.3 2.3q-6.7-5.8-13.4 0Zm3.6 3.7q5.4-4.8 10.8 0l-2.3 2.3q-3.1-2.7-6.2 0Zm3.5 3.6q1.9-1.9 3.8 0L310 33Z"/>
+        <rect x="324" y="20" width="24" height="12" rx="3.5" fill="none" stroke="currentColor" opacity=".6"/>
+        <rect x="326" y="22" width="10" height="8" rx="1.5"/><path d="M350 24v4q3-2 0-4Z"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- Cabeçalho -->
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="CvDossier — início">
+        <img src="assets/marca/simbolo.png" alt="" width="30" height="34">
+        <span class="wordmark"><span class="wm-cv">Cv</span>Dossier</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#vagas">Vagas</a>
+        <a href="#modelos">Modelos</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#aparencia">Aparência</a>
+        <a href="#perguntas">Perguntas</a>
+        <a class="btn btn-sm btn-dark nav-cta magnetic" href="#descarregar">Descarregar a app</a>
+      </nav>
+      <button class="nav-toggle" aria-controls="nav" aria-expanded="false" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- Apresentação -->
+    <section class="hero hero-app">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="slogan" aria-label="«A tua trajetória merece uma boa apresentação.»">
+            <span class="w q" style="--i:0" aria-hidden="true">“</span><span class="w" style="--i:1" aria-hidden="true">A</span>
+            <span class="w" style="--i:2" aria-hidden="true">tua</span>
+            <span class="w grad" style="--i:3" aria-hidden="true">trajetória</span>
+            <span class="w" style="--i:4" aria-hidden="true">merece</span>
+            <span class="w" style="--i:5" aria-hidden="true">uma</span>
+            <span class="w" style="--i:6" aria-hidden="true">boa</span>
+            <span class="nw"><span class="w hl" style="--i:7" aria-hidden="true"><em>apresentação.</em><svg class="underline" viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M3 14C60 6 140 3 297 9" pathLength="1" vector-effect="non-scaling-stroke"/></svg></span><span class="w q" style="--i:8" aria-hidden="true">”</span></span>
+          </h1>
+          <p class="lead reveal">Cria currículos, cartas e relatórios no telemóvel. Encontra vagas e acompanha as tuas candidaturas. Se estás a recrutar, publica as vagas da tua empresa.</p>
+          <div class="store-badges reveal" role="group" aria-label="Descarregar o CvDossier">
+            <a class="store-badge" href="https://apps.apple.com/us/app/cvdossier/id6822973085"><img src="assets/lojas/app-store-pt.svg" alt="Descarregar na App Store" width="120" height="40"></a>
+            <a class="store-badge store-badge-google" href="https://play.google.com/store/apps/details?id=com.cvdossier.app"><img src="assets/lojas/google-play-pt-br.png" alt="Disponível no Google Play" width="646" height="250"></a>
+          </div>
+          <p class="hero-note reveal"><a href="#apresentacao"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m10 7 7 5-7 5Z" fill="currentColor"/></svg>Ver apresentação</a></p>
+        </div>
+        <a class="app-preview" href="#aparencia" aria-label="Comparar os temas claro e escuro no ecrã Modelos">
+          <span class="preview-device preview-light">
+            <span class="app-shot shot-claro">
+              <svg aria-hidden="true" viewBox="0 0 390 54"><use href="#device-status"/></svg>
+              <img src="assets/app/modelos-claro.jpg" width="744" height="1280" alt="Modelos de documentos profissionais no tema claro" fetchpriority="high">
+              <span class="home-indicator" aria-hidden="true"></span>
+            </span>
+          </span>
+          <span class="preview-device preview-dark">
+            <span class="app-shot shot-escuro">
+              <svg aria-hidden="true" viewBox="0 0 390 54"><use href="#device-status"/></svg>
+              <img src="assets/app/modelos-escuro.jpg" width="689" height="1280" alt="Modelos no tema escuro, com as abas Documentos, Vagas, Mensagens e Conta" fetchpriority="high">
+              <span class="home-indicator" aria-hidden="true"></span>
+            </span>
+          </span>
+        </a>
+      </div>
+      <a class="scroll-cue" href="#vagas" aria-label="Conhecer as vagas e candidaturas"><span></span></a>
+    </section>
+
+    <!-- Vagas e apresentação -->
+    <section class="section jobs" id="vagas" aria-labelledby="jobs-title">
+      <div class="container jobs-grid">
+        <div class="jobs-copy">
+          <p class="kicker">Vagas e candidaturas</p>
+          <h2 id="jobs-title">Dos dois lados <em>da vaga.</em></h2>
+          <div class="job-feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <div>
+              <h3>Procuras emprego?</h3>
+              <p>Filtra as vagas por cidade, escolhe o currículo que queres enviar e acompanha cada etapa. Quando tiveres uma entrevista marcada, adiciona-a ao calendário.</p>
+            </div>
+          </div>
+          <div class="job-feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="3"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 12h20M10 12v2h4v-2"/></svg>
+            <div>
+              <h3>Estás a recrutar?</h3>
+              <p>Publica a vaga e escolhe as perguntas da candidatura. No painel, consulta os currículos, organiza a seleção por etapas e marca entrevistas.</p>
+            </div>
+          </div>
+          <div class="job-feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18a8.5 8.5 0 1 1 4 2l-6 1.5Z"/><path d="M8.5 10h7m-7 4h4"/></svg>
+            <div>
+              <h3>Precisas de ajuda?</h3>
+              <p>Na aba Mensagens, fala com a equipa CvDossier. Podes enviar texto, imagens e ficheiros para explicar a tua dúvida.</p>
+            </div>
+          </div>
+        </div>
+        <figure class="hero-film" id="apresentacao" aria-labelledby="film-title">
+          <div class="film-player">
+            <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/4fbLW0_QiBw?si=jN8IiNcu0qVP_7es" title="Uma vaga, dois lados | Como procurar emprego e recrutar no CvDossier" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <figcaption class="film-caption">
+            <div><p class="film-title" id="film-title">Conhece o <em>CvDossier.</em></p><p>Vê como procurar emprego e recrutar na app.</p></div>
+            <a class="film-external" href="https://www.youtube.com/watch?v=4fbLW0_QiBw" target="_blank" rel="noopener noreferrer" aria-label="Ver apresentação no YouTube (abre num novo separador)">YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- História -->
+    <section class="story" id="historia" data-dark>
+      <div class="story-pin">
+        <div class="container story-inner">
+          <p class="kicker kicker-light">Cada percurso conta</p>
+          <p class="story-text" data-scrub>Por trás de cada currículo há uma <em>vida inteira.</em> Noites de estudo. O primeiro emprego. A coragem de recomeçar. Os sonhos que ainda estão a caminho. Tudo isso merece ser visto e <em>bem apresentado.</em></p>
+          <p class="story-sign">É para isso que existe o <strong><span class="wm-cv">Cv</span>Dossier</strong>.</p>
+        </div>
+        <div class="moments marquee" aria-hidden="true">
+          <ul class="marquee-track">
+            <li>O primeiro emprego</li><li>O estágio de verão</li><li>A candidatura ao mestrado</li><li>A mudança de carreira</li><li>A bolsa de estudo</li><li>A promoção</li><li>O recomeço</li><li>O sonho de trabalhar fora</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modelos -->
+    <section class="section models" id="modelos">
+      <div class="container">
+        <div class="section-head center">
+          <p class="kicker reveal">Modelos</p>
+          <h2 class="reveal">Um ponto de partida. <em>A tua apresentação.</em></h2>
+          <p class="sub reveal">Do primeiro currículo ao relatório de estágio, escolhe um modelo e adapta o texto, as cores e a apresentação ao teu trabalho.</p>
+        </div>
+      </div>
+      <div class="wall">
+        <div class="wall-inner">
+          <div class="marquee" data-direction="left">
+            <ul class="marquee-track">
+              <li><figure><img src="assets/modelos/luanda.webp" alt="Modelo Luanda" loading="lazy" width="400" height="566"><figcaption>Luanda</figcaption></figure></li>
+              <li><figure><img src="assets/modelos/estreia.webp" alt="Modelo Estreia" loading="lazy" width="400" height="566"><figcaption>Estreia</figcaption></figure></li>
+              <li><figure><img src="assets/modelos/sintra.webp" alt="Modelo Sintra" loading="lazy" width="400" height="566"><figcaption>Sintra</figcaption></figure></li>
+              <li><figure><img src="assets/modelos/codigo.webp" alt="Modelo Código" loading="lazy" width="400" height="566"><figcaption>Código</figcaption></figure></li>
+              <li><figure><img src="assets/modelos/capital.webp" alt="Modelo Capital" loading="lazy" width="400" height="566"><figcaption>Capital</figcaption></figure></li>
+              <li><figure><img src="assets/modelos/campus.webp" alt="Modelo Campus" loading="lazy" width="400" height="566"><figcaption>Campus</figcaption></figure></li>
+            </ul>
+          </div>
+          <div class="marquee" data-direction="right">
+            <ul class="marquee-track">
+              <li><figure><img src="assets/modelos/lisboa.webp" alt="Modelo Lisboa" loading="lazy" width="400" height="566"><figcaption>Lisboa</figcaption></figure></li>
+              <li><figure><img src="assets/modelos/aurora.webp" alt="Modelo Aurora" loading="lazy" width="400" height="566"><figcaption>Aurora</figcaption></figure></li>
+              <li><figure><img src="assets/modelos/essencial.webp" alt="Modelo Essencial" loading="lazy" width="400" height="566"><figcaption>Essencial</figcaption></figure></li>
+              <li><figure><img src="assets/modelos/benguela.webp" alt="Modelo Benguela" loading="lazy" width="400" height="566"><figcaption>Benguela</figcaption></figure></li>
+              <li><figure><img src="assets/modelos/porto.webp" alt="Modelo Porto" loading="lazy" width="400" height="566"><figcaption>Porto</figcaption></figure></li>
+              <li><figure><img src="assets/modelos/mindelo.webp" alt="Modelo Mindelo" loading="lazy" width="400" height="566"><figcaption>Mindelo</figcaption></figure></li>
+            </ul>
+          </div>
+          <div class="marquee" data-direction="left">
+            <ul class="marquee-track">
+              <li><figure><img src="assets/modelos/faro.webp" alt="Modelo Faro" loading="lazy" width="400" height="566"><figcaption>Faro</figcaption></figure></li>
+              <li><figure><img src="assets/modelos/nova.webp" alt="Modelo Nova" loading="lazy" width="400" height="566"><figcaption>Nova</figcaption></figure></li>
+              <li><figure><img src="assets/modelos/pixel.webp" alt="Modelo Pixel" loading="lazy" width="400" height="566"><figcaption>Pixel</figcaption></figure></li>
+              <li><figure><img src="assets/modelos/atlantico.webp" alt="Modelo Atlântico" loading="lazy" width="400" height="566"><figcaption>Atlântico</figcaption></figure></li>
+              <li><figure><img src="assets/modelos/coimbra.webp" alt="Modelo Coimbra" loading="lazy" width="400" height="566"><figcaption>Coimbra</figcaption></figure></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Benefícios -->
+    <section class="section" id="beneficios">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker reveal">Por que o CvDossier?</p>
+          <h2 class="reveal">Dá forma à tua <em>experiência.</em></h2>
+          <p class="sub reveal">Quer estejas a preparar o primeiro currículo ou a atualizar o teu percurso, o CvDossier ajuda-te a organizar e apresentar o que tens para oferecer.</p>
+        </div>
+
+        <div class="bento">
+          <article class="card card-studio spot reveal">
+            <div class="card-text">
+              <span class="icon"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1 0 1.6-.8 1.6-1.6 0-.5-.2-.8-.4-1.1-.3-.3-.4-.6-.4-1 0-.9.7-1.6 1.6-1.6h1.9A4.8 4.8 0 0 0 21 11c0-4.4-4-8-9-8Z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7.5" r="1.2"/><circle cx="15" cy="7.8" r="1.2"/></svg></span>
+              <h3>Dá o teu toque</h3>
+              <p>Personaliza cores, fontes e elementos até encontrares uma apresentação que combine contigo. Experimenta aqui.</p>
+              <div class="studio-controls">
+                <div class="swatches" role="radiogroup" aria-label="Cor de destaque">
+                  <button role="radio" aria-checked="true" aria-label="Azul-marinho" style="--c:#0A2A6B" data-color="#0A2A6B"></button>
+                  <button role="radio" aria-checked="false" aria-label="Azul" style="--c:#2B8AF7" data-color="#2B8AF7"></button>
+                  <button role="radio" aria-checked="false" aria-label="Verde" style="--c:#1F7A4D" data-color="#1F7A4D"></button>
+                  <button role="radio" aria-checked="false" aria-label="Terracota" style="--c:#C2562F" data-color="#C2562F"></button>
+                  <button role="radio" aria-checked="false" aria-label="Violeta" style="--c:#6D4AFF" data-color="#6D4AFF"></button>
+                  <button role="radio" aria-checked="false" aria-label="Grafite" style="--c:#1F2430" data-color="#1F2430"></button>
+                </div>
+                <div class="seg" role="radiogroup" aria-label="Fonte do nome">
+                  <button role="radio" aria-checked="true" data-font="sans">Aa <small>Sans</small></button>
+                  <button role="radio" aria-checked="false" data-font="serif"><span class="serif">Aa</span> <small>Serif</small></button>
+                </div>
+              </div>
+            </div>
+            <div class="mini-cv-wrap" aria-hidden="true">
+              <div class="mini-cv" id="miniCv">
+                <aside class="mc-side">
+                  <span class="mc-avatar">AC</span>
+                  <span class="mc-h">Contacto</span>
+                  <i style="width:80%"></i><i style="width:64%"></i><i style="width:72%"></i>
+                  <span class="mc-h">Competências</span>
+                  <b style="--w:88%"></b><b style="--w:70%"></b><b style="--w:78%"></b><b style="--w:56%"></b>
+                  <span class="mc-h">Idiomas</span>
+                  <i style="width:60%"></i><i style="width:48%"></i>
+                </aside>
+                <div class="mc-main">
+                  <strong class="mc-name">Ana Costa</strong>
+                  <span class="mc-role">Designer de Comunicação</span>
+                  <span class="mc-t">Perfil</span>
+                  <i></i><i></i><i style="width:76%"></i>
+                  <span class="mc-t">Experiência</span>
+                  <em class="mc-row"><u></u><s></s></em>
+                  <i></i><i style="width:88%"></i><i style="width:64%"></i>
+                  <em class="mc-row"><u></u><s></s></em>
+                  <i></i><i style="width:82%"></i>
+                  <span class="mc-t">Formação</span>
+                  <em class="mc-row"><u></u><s></s></em>
+                  <i style="width:70%"></i>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card spot reveal">
+            <span class="icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h13"/></svg></span>
+            <h3>Usa os teus dados</h3>
+            <p>Preenche o perfil profissional uma vez. Ao criar um currículo, escolhe usar os teus dados ou manter os exemplos.</p>
+          </article>
+
+          <article class="card spot reveal">
+            <span class="icon"><svg viewBox="0 0 24 24"><path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg></span>
+            <h3>Edita em conjunto</h3>
+            <p>Convida alguém por e-mail ou partilha uma ligação para reverem o documento em tempo real.</p>
+          </article>
+
+          <article class="card card-wide spot fold reveal">
+            <div>
+              <span class="icon"><svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h4"/></svg></span>
+              <h3>Mais do que um currículo</h3>
+              <p>Completa a candidatura com uma carta. Para um relatório de estágio ou de projeto, abre Docs profissionais e adapta a capa e as páginas ao teu conteúdo.</p>
+            </div>
+            <ul class="doc-pills">
+              <li>Currículos</li>
+              <li>Documentos profissionais</li>
+              <li>Cartas de apresentação</li>
+              <li>Cartas de motivação</li>
+              <li>Cartas de recomendação</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como funciona -->
+    <section class="section how" id="como-funciona">
+      <div class="container how-grid">
+        <div class="how-visual" aria-hidden="true">
+          <div class="phone how-phone">
+            <div class="phone-screen">
+              <div class="screen is-on">
+                <span class="app-shot shot-claro">
+                  <svg aria-hidden="true" viewBox="0 0 390 54"><use href="#device-status"/></svg>
+                  <img src="assets/app/modelos-claro.jpg" alt="" loading="lazy" width="744" height="1280">
+                  <span class="home-indicator" aria-hidden="true"></span>
+                </span>
+              </div>
+              <div class="screen screen-editor">
+                <div class="ed-bar"><span>‹</span><b>Editar</b><span>•••</span></div>
+                <div class="ed-page"><img src="assets/modelos/aurora-hd.webp" alt="" loading="lazy" width="794" height="1123"><span class="ed-sel"></span></div>
+                <div class="ed-tools"><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="screen screen-editor">
+                <div class="ed-bar"><span>‹</span><b>Editar</b><span>•••</span></div>
+                <div class="ed-page"><img src="assets/modelos/aurora-hd.webp" alt="" loading="lazy" width="794" height="1123"></div>
+                <div class="sheet">
+                  <b>Exportar</b>
+                  <div class="sheet-row"><i class="fi fi-pdf">PDF</i>PDF<span class="radio on"></span></div>
+                  <div class="sheet-row"><i class="fi fi-doc">DOC</i>Word editável<small class="pro">Premium</small><span class="radio"></span></div>
+                  <div class="sheet-row"><i class="fi fi-ppt">PPT</i>PowerPoint editável<small class="pro">Premium</small><span class="radio"></span></div>
+                  <span class="sheet-btn">Exportar</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="section-head">
+            <p class="kicker reveal">Como funciona</p>
+            <h2 class="reveal">Do teu percurso ao currículo, <em>passo a passo.</em></h2>
+          </div>
+          <ol class="steps" id="steps">
+            <li class="step">
+              <span class="step-n">1</span>
+              <div><h3>Escolhe um modelo</h3><p>Em Modelos, abre Currículos e escolhe um estilo. Podes começar com os dados do teu perfil profissional ou editar o texto de exemplo.</p></div>
+            </li>
+            <li class="step">
+              <span class="step-n">2</span>
+              <div><h3>Personaliza e confere</h3><p>Arrasta, redimensiona e ajusta cada elemento. Revê todas as páginas antes de partilhar.</p></div>
+            </li>
+            <li class="step">
+              <span class="step-n">3</span>
+              <div><h3>Exporta no formato certo</h3><p>Guarda em PDF ou, com o Premium, em Word e PowerPoint editáveis, conforme o que precisas.</p></div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formatos -->
+    <section class="section" id="formatos">
+      <div class="container">
+        <div class="section-head center">
+          <p class="kicker reveal">Exportação</p>
+          <h2 class="reveal">O teu currículo em <em>três formatos.</em></h2>
+          <p class="sub reveal">O PDF está disponível em todos os planos. Com o Premium, podes continuar a editar o documento no Word ou no PowerPoint.</p>
+        </div>
+        <div class="formats">
+          <article class="format spot reveal">
+            <span class="file file-pdf"><span>PDF</span></span>
+            <h3>PDF</h3>
+            <p>Para partilhar o currículo exatamente com a apresentação preparada na app.</p>
+          </article>
+          <article class="format spot reveal">
+            <span class="file file-doc"><span>DOCX</span></span>
+            <h3>Word editável <span class="tag-premium">Premium</span></h3>
+            <p>Para continuar a trabalhar o texto no Word. A organização das páginas pode mudar.</p>
+          </article>
+          <article class="format spot reveal">
+            <span class="file file-ppt"><span>PPTX</span></span>
+            <h3>PowerPoint editável <span class="tag-premium">Premium</span></h3>
+            <p>Para ajustar texto e elementos no PowerPoint, com uma página do currículo por slide.</p>
+          </article>
+        </div>
+        <p class="fine center reveal">Confere o resultado antes de partilhar. As fontes e os espaçamentos podem variar no Word e no PowerPoint.</p>
+      </div>
+    </section>
+
+    <!-- Claro / escuro -->
+    <section class="section dark-band" id="aparencia" data-dark>
+      <div class="container theme-grid">
+        <div>
+          <p class="kicker reveal">Aparência</p>
+          <h2 class="reveal">De dia ou de noite, <em>à tua maneira.</em></h2>
+          <p class="sub reveal">Alterna entre Claro e Escuro ou escolhe Sistema para seguir o tema do telemóvel. Os documentos mantêm as suas cores quando os exportas.</p>
+          <ul class="ticks reveal">
+            <li>O trabalho fica guardado no telemóvel e sincronizado com a tua conta.</li>
+            <li>A app em português, inglês ou francês.</li>
+            <li>Fontes clássicas do Word, prontas a usar.</li>
+          </ul>
+          <p class="hint reveal">Arrasta a linha ou usa as setas do teclado para comparar os dois temas.</p>
+        </div>
+        <div class="compare-wrap reveal">
+          <div class="phone compare" id="compare" style="--pos:50%">
+            <div class="phone-screen">
+              <span class="app-shot shot-escuro">
+                <svg aria-hidden="true" viewBox="0 0 390 54"><use href="#device-status"/></svg>
+                <img src="assets/app/modelos-escuro.jpg" alt="Modelos de relatórios no tema escuro" loading="lazy" width="689" height="1280">
+                <span class="home-indicator" aria-hidden="true"></span>
+              </span>
+              <span class="app-shot shot-claro compare-top">
+                <svg aria-hidden="true" viewBox="0 0 390 54"><use href="#device-status"/></svg>
+                <img src="assets/app/modelos-claro.jpg" alt="Os mesmos modelos de relatórios no tema claro" loading="lazy" width="744" height="1280">
+                <span class="home-indicator" aria-hidden="true"></span>
+              </span>
+              <span class="compare-handle" aria-hidden="true"><span></span></span>
+            </div>
+            <input type="range" min="0" max="100" value="50" aria-label="Percentagem do ecrã em tema claro">
+          </div>
+          <div class="compare-labels" aria-hidden="true"><span>Claro</span><span>Escuro</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planos -->
+    <section class="section" id="planos">
+      <div class="container">
+        <div class="section-head center">
+          <p class="kicker reveal">Planos</p>
+          <h2 class="reveal">Começa grátis. <em>Fica à vontade.</em></h2>
+        </div>
+        <div class="plans">
+          <article class="plan spot reveal">
+            <h3>Gratuito</h3>
+            <p class="plan-tag">Para começar sem pagar</p>
+            <ul class="ticks">
+              <li>Uma seleção de modelos de currículos e cartas</li>
+              <li>Edição de texto, páginas e elementos</li>
+              <li>Exportação em PDF</li>
+              <li>Inclui anúncios</li>
+            </ul>
+          </article>
+          <article class="plan plan-premium fold reveal">
+            <span class="badge">Opcional</span>
+            <h3>Premium</h3>
+            <p class="plan-tag">Mais opções de edição e exportação</p>
+            <ul class="ticks">
+              <li>Todos os modelos de currículos e cartas</li>
+              <li>Exportação em PDF, Word e PowerPoint editáveis</li>
+              <li>Sem anúncios enquanto a assinatura estiver ativa</li>
+              <li>Subscreves e cancelas no Google Play ou na App Store</li>
+            </ul>
+          </article>
+        </div>
+        <p class="fine center reveal">O preço e as condições aparecem na loja antes de confirmares a compra.</p>
+      </div>
+    </section>
+
+    <!-- Perguntas -->
+    <section class="section faq" id="perguntas">
+      <div class="container faq-grid">
+        <div class="section-head">
+          <p class="kicker reveal">Perguntas frequentes</p>
+          <h2 class="reveal">Antes de <em>começar.</em></h2>
+          <p class="sub reveal">Ainda tens dúvidas? Escreve para <a href="mailto:geralcvdossier@gmail.com">geralcvdossier@gmail.com</a>.</p>
+        </div>
+        <div class="faq-list reveal">
+          <details>
+            <summary>O CvDossier já está disponível?</summary>
+            <p>Sim. O CvDossier já está disponível para iOS e Android. Descarrega diretamente na <a href="https://apps.apple.com/us/app/cvdossier/id6822973085">App Store</a> ou no <a href="https://play.google.com/store/apps/details?id=com.cvdossier.app">Google Play</a> e cria a tua conta na app para começar.</p>
+          </details>
+          <details>
+            <summary>Como me candidato a uma vaga?</summary>
+            <p>Na conta de candidato, abre Vagas, escolhe uma oportunidade e revê os requisitos. Usa os dados do teu perfil profissional, completa as respostas em falta e confirma o currículo antes de enviar.</p>
+          </details>
+          <details>
+            <summary>Como publico uma vaga?</summary>
+            <p>Com uma conta de recrutador, abre Vagas, indica a localização e as condições e define as perguntas que queres fazer. Revê o anúncio antes de o publicar.</p>
+          </details>
+          <details>
+            <summary>Preciso de experiência profissional para criar um currículo?</summary>
+            <p>Não. Podes dar destaque à formação, às competências e aos projetos que já realizaste. O currículo também serve para apresentar o teu primeiro passo profissional.</p>
+          </details>
+          <details>
+            <summary>Posso personalizar o currículo?</summary>
+            <p>Sim. Parte de um modelo e ajusta texto, cores, fontes e disposição dos elementos.</p>
+          </details>
+          <details>
+            <summary>Em que formatos posso exportar?</summary>
+            <p>Em PDF, em todos os planos. Com o Premium, também em Word editável (.docx) e PowerPoint editável (.pptx), para continuares a trabalhar o currículo. Confere o resultado ao abrir no Word ou no PowerPoint.</p>
+          </details>
+          <details>
+            <summary>O CvDossier é gratuito?</summary>
+            <p>Sim, podes começar grátis. A versão gratuita é financiada por anúncios, inclui uma seleção de modelos de currículos e cartas e exporta em PDF. O Premium, uma assinatura opcional gerida pelo Google Play ou pela App Store, desbloqueia todos os modelos, a exportação em Word e PowerPoint e remove os anúncios.</p>
+          </details>
+          <details>
+            <summary>Preciso de uma conta?</summary>
+            <p>Sim. Cria a tua conta na app para começar. A conta associa os teus documentos e fotografias ao teu perfil.</p>
+          </details>
+          <details>
+            <summary>Como posso gerir ou eliminar a minha conta?</summary>
+            <p>Podes pedir a eliminação nas definições da app e tens 30 dias para cancelar o pedido. Consulta <a href="eliminacao-de-conta.html">Gestão e eliminação de conta</a> para conhecer todos os passos.</p>
+          </details>
+          <details>
+            <summary>Onde consulto as condições e a privacidade?</summary>
+            <p>Nos <a href="termos.html">Termos de utilização</a> e na <a href="privacidade.html">Política de privacidade</a>. Aí encontras as condições de uso, as responsabilidades e as informações sobre os teus dados.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chamada final -->
+    <section class="cta-final" id="descarregar" aria-labelledby="download-title">
+      <div class="container">
+        <div class="cta-box fold reveal">
+          <div class="aurora aurora-dark" aria-hidden="true"><i></i><i></i><i></i></div>
+          <img class="cta-watermark" src="assets/marca/simbolo.png" alt="" aria-hidden="true">
+          <img class="cta-mark" src="assets/marca/simbolo.png" alt="" aria-hidden="true">
+          <h2 id="download-title">Começa pela forma como <em>te apresentas.</em></h2>
+          <p>Descarrega o CvDossier para iOS ou Android. Cria a tua conta de candidato ou de recrutador para começar.</p>
+          <div class="store-badges store-badges-centered" role="group" aria-label="Descarregar o CvDossier">
+            <a class="store-badge" href="https://apps.apple.com/us/app/cvdossier/id6822973085"><img src="assets/lojas/app-store-pt.svg" alt="Descarregar na App Store" width="120" height="40" loading="lazy"></a>
+            <a class="store-badge store-badge-google" href="https://play.google.com/store/apps/details?id=com.cvdossier.app"><img src="assets/lojas/google-play-pt-br.png" alt="Disponível no Google Play" width="646" height="250" loading="lazy"></a>
+          </div>
+          <a class="link-light" href="#modelos">Explorar modelos →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-slogan reveal"><span class="q">“</span>A tua trajetória merece uma boa <em>apresentação.</em><span class="q">”</span></p>
+    </div>
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#inicio">
+          <img src="assets/marca/simbolo.png" alt="" width="30" height="34">
+          <span class="wordmark"><span class="wm-cv">Cv</span>Dossier</span>
+        </a>
+        <p class="footer-desc">Currículos, documentos profissionais e vagas no teu telemóvel.</p>
+        <ul class="socials" aria-label="Redes sociais do CvDossier">
+          <li><a class="social social-instagram" href="https://www.instagram.com/cvdossier.app" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg></a></li>
+          <li><a class="social social-facebook" href="https://www.facebook.com/share/1A5DA8bvFd/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.6 21.5v-8.2h2.8l.4-3.3h-3.2V7.9c0-.9.3-1.6 1.6-1.6H17V3.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.5v3.3h2.8v8.2h3.3Z"/></svg></a></li>
+          <li><a class="social social-tiktok" href="https://www.tiktok.com/@cvdossier.app" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2.5h-3.3v12.9a2.8 2.8 0 1 1-2.8-2.8c.3 0 .6 0 .9.1V9.4a6.1 6.1 0 1 0 5.2 6V8.9a7.8 7.8 0 0 0 4.5 1.4V7a4.5 4.5 0 0 1-4.5-4.5Z"/></svg></a></li>
+          <li><a class="social social-linkedin" href="https://www.linkedin.com/company/cvdossierapp/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.2" cy="5.3" r="2.1" fill="currentColor"/><path fill="currentColor" d="M3.4 9h3.6v11.5H3.4zM9.3 9h3.5v1.6c.5-.9 1.7-1.9 3.6-1.9 3.6 0 4.3 2.4 4.3 5.4v6.4h-3.6v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3v5.8H9.3z"/></svg></a></li>
+          <li><a class="social social-youtube" href="https://youtube.com/@cvdossierapp" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M21.6 7.3a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.5a2.6 2.6 0 0 0-1.8 1.8C2 8.9 2 12 2 12s0 3.1.4 4.7a2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.5a2.6 2.6 0 0 0 1.8-1.8c.4-1.6.4-4.7.4-4.7s0-3.1-.4-4.7ZM10 15V9l5.2 3L10 15Z"/></svg></a></li>
+        </ul>
+      </div>
+      <nav aria-label="Produto">
+        <h4>Produto</h4>
+        <a href="https://apps.apple.com/us/app/cvdossier/id6822973085">Descarregar no iOS</a>
+        <a href="https://play.google.com/store/apps/details?id=com.cvdossier.app">Descarregar no Android</a>
+        <a href="#modelos">Modelos</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#aparencia">Aparência</a>
+        <a href="#formatos">Formatos</a>
+        <a href="#vagas">Vagas</a>
+        <a href="#planos">Planos</a>
+      </nav>
+      <nav aria-label="Legal">
+        <h4>Legal</h4>
+        <a href="termos.html">Termos de utilização</a>
+        <a href="privacidade.html">Política de privacidade</a>
+        <a href="eliminacao-de-conta.html">Gestão e eliminação de conta</a>
+      </nav>
+      <div>
+        <h4>Apoio</h4>
+        <p class="fine">Contacto de suporte.</p>
+        <a href="mailto:geralcvdossier@gmail.com">geralcvdossier@gmail.com</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span data-year>2026</span> CvDossier. Todos os direitos reservados.</span>
+      <span>Google Play é uma marca da Google LLC. App Store é uma marca da Apple Inc.</span>
+    </div>
+  </footer>
+
+  <script src="script.js?v=modelos-2" defer></script>
+</body>
+</html>
